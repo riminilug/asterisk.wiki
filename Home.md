@@ -1,0 +1,2 @@
+# Sperimentazione su centralino Asterisk
+
